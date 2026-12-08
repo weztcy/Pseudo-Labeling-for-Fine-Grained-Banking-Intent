@@ -1,0 +1,46 @@
+text,category,raw_row_id,norm_text,label_id,row_id,split
+I am still waiting on my card?,card_arrival,0,i am still waiting on my card?,0,0,val
+Do you have info about the card on delivery?,card_arrival,6,do you have info about the card on delivery?,0,6,val
+Why has my new card still not come?,card_arrival,10,why has my new card still not come?,0,10,val
+I just got my card.  It's not linked yet--how do I do that?,card_linking,28,i just got my card. it's not linked yet--how do i do that?,1,28,val
+If I find a card I lost do I need to dispose of it? Or can I re-active the card and continue to use it?,card_linking,32,if i find a card i lost do i need to dispose of it? or can i re-active the card and continue to use it?,1,32,val
+I found my old card. Can I link it back into the app?,card_linking,36,i found my old card. can i link it back into the app?,1,36,val
+If I have a physical card can I link it?,card_linking,41,if i have a physical card can i link it?,1,41,val
+I need to know what your exchange rates are.,exchange_rate,65,i need to know what your exchange rates are.,2,65,val
+What do you use to figure out the exchange rate for the card?,exchange_rate,69,what do you use to figure out the exchange rate for the card?,2,69,val
+I need to know what foreign exchange rate I can get.,exchange_rate,71,i need to know what foreign exchange rate i can get.,2,71,val
+What are the current exchange rates?,exchange_rate,72,what are the current exchange rates?,2,72,val
+"Hi, I am disappointed to see such a bad exchange rate and hope you can assist me. Would you be able to confirm the official interbank exchange rate for me?",card_payment_wrong_exchange_rate,76,"hi, i am disappointed to see such a bad exchange rate and hope you can assist me. would you be able to confirm the official interbank exchange rate for me?",3,76,val
+My payment has an incorrect exchange rate.,card_payment_wrong_exchange_rate,81,my payment has an incorrect exchange rate.,3,81,val
+The amount of exchange was not correct for the item i bought.,card_payment_wrong_exchange_rate,93,the amount of exchange was not correct for the item i bought.,3,93,val
+The exchange rate from my card payment isn't right.,card_payment_wrong_exchange_rate,94,the exchange rate from my card payment isn't right.,3,94,val
+Why do I see an extra £1 charge on my statement?,extra_charge_on_statement,103,why do i see an extra £1 charge on my statement?,4,103,val
+I have no idea why there is a dollar that has been charged to my account.,extra_charge_on_statement,112,i have no idea why there is a dollar that has been charged to my account.,4,112,val
+Where did this extra €1 fee on my statement come from?,extra_charge_on_statement,115,where did this extra €1 fee on my statement come from?,4,115,val
+"Hey, I got charged extra for some reason when I purchased an app. Is this a hidden fee or something? I don't think it's very cool.",extra_charge_on_statement,122,"hey, i got charged extra for some reason when i purchased an app. is this a hidden fee or something? i don't think it's very cool.",4,122,val
+Why is the cash withdrawal under pending?,pending_cash_withdrawal,129,why is the cash withdrawal under pending?,5,129,val
+"Cash withdrawal has been pending, why is it so?",pending_cash_withdrawal,134,"cash withdrawal has been pending, why is it so?",5,134,val
+How long does it take to verify a cash withdraw?,pending_cash_withdrawal,136,how long does it take to verify a cash withdraw?,5,136,val
+"Hello. I looked at my account and see that a transaction I tried to do is pending, but I did not complete that transaction. When I was at the ATM, the machine declined my card. Can you make sure that transaction does not go through because I definitely did not receive the money.",pending_cash_withdrawal,141,"hello. i looked at my account and see that a transaction i tried to do is pending, but i did not complete that transaction. when i was at the atm, the machine declined my card. can you make sure that transaction does not go through because i definitely did not receive the money.",5,141,val
+How many different currencies can I hold money in?,fiat_currency_support,150,how many different currencies can i hold money in?,6,150,val
+Do you allow currency exchanges?,fiat_currency_support,151,do you allow currency exchanges?,6,151,val
+I want to have multiple currencies in my account if possible.,fiat_currency_support,160,i want to have multiple currencies in my account if possible.,6,160,val
+What currencies do you offer?,fiat_currency_support,171,what currencies do you offer?,6,171,val
+When will my card be here?,card_delivery_estimate,189,when will my card be here?,7,189,val
+How long will delivery to the US take?,card_delivery_estimate,190,how long will delivery to the us take?,7,190,val
+how long does delivery take?,card_delivery_estimate,196,how long does delivery take?,7,196,val
+"To deliver to the US, how long will it take?",card_delivery_estimate,197,"to deliver to the us, how long will it take?",7,197,val
+Can I have my account add money automatically in certain intervals?,automatic_top_up,209,can i have my account add money automatically in certain intervals?,8,209,val
+I will be traveling.  Can I add money automatically?,automatic_top_up,212,i will be traveling. can i add money automatically?,8,212,val
+Can I add money to my card automatically during a trip?,automatic_top_up,219,can i add money to my card automatically during a trip?,8,219,val
+Can I auto top if I'm low on funds?,automatic_top_up,221,can i auto top if i'm low on funds?,8,221,val
+"My card isn't working at all, I need assistance. It's really frustrating.",card_not_working,227,"my card isn't working at all, i need assistance. it's really frustrating.",9,227,val
+HOW LONG THE CARD VALIDITY,card_not_working,243,how long the card validity,9,243,val
+I am unable to use my card for some reason.,card_not_working,246,i am unable to use my card for some reason.,9,246,val
+How can I change to another currency?,exchange_via_app,252,how can i change to another currency?,10,252,val
+Can i add a new currency to my account?,exchange_via_app,260,can i add a new currency to my account?,10,260,val
+How can I change currency type?,exchange_via_app,268,how can i change currency type?,10,268,val
+What's the phone number to freeze a card?,lost_or_stolen_card,281,what's the phone number to freeze a card?,11,281,val
+My card has been stolen what do I do?,lost_or_stolen_card,291,my card has been stolen what do i do?,11,291,val
+I believe that my card has been stolen!,lost_or_stolen_card,294,i believe that my card has been stolen!,11,294,val
+Can you send me a new card and block my current one. I'm in Spain and my wallet was stolen.,lost_or_stolen_card,296,can you send me a new card and block my current one. i'm in spain and my wallet was stolen.,11,296,val

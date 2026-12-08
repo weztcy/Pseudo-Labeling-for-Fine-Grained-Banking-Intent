@@ -1,0 +1,32 @@
+{
+  "encoder_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "max_ssl_rounds": 3,
+  "tuned_tfidf_C": {
+    "5": 50.0,
+    "10": 20.0
+  },
+  "tuned_minilm_sup_C": {
+    "5": 50.0,
+    "10": 10.0
+  },
+  "tuned_ssl_config": {
+    "5": {
+      "C": 20.0,
+      "max_per_intent": 10,
+      "w_pl": 0.25,
+      "tau_conf": 0.35,
+      "tau_margin": 0.1,
+      "mean_val_macro_f1": 0.77696
+    },
+    "10": {
+      "C": 10.0,
+      "max_per_intent": 10,
+      "w_pl": 0.25,
+      "tau_conf": 0.75,
+      "tau_margin": 0.35,
+      "mean_val_macro_f1": 0.83164
+    }
+  },
+  "tuned_full_tfidf_C": 20.0,
+  "tuned_full_minilm_C": 20.0
+}

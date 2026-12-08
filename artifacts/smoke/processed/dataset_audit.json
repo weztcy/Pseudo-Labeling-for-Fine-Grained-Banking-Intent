@@ -1,0 +1,222 @@
+{
+  "smoke_mode": true,
+  "unit_of_observation": "Single customer banking query utterance (column 'text') mapped to 1 of 77 fine-grained banking intents (column 'category').",
+  "dataset_hashes_sha256": {
+    "categories.json": "53261da888122daf2d120d925458631d9619e15d82e56052e7a42e535ce32b63",
+    "LICENSE.txt": "7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661",
+    "test.csv": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+    "train.csv": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b"
+  },
+  "counts": {
+    "raw_train_rows": 300,
+    "raw_test_rows": 120,
+    "num_categories": 12,
+    "train_empty_dropped": 0,
+    "test_empty_count": 0,
+    "train_conflict_rows_dropped": 0,
+    "cross_split_overlap_unique_norms": 0,
+    "cross_split_overlap_train_rows_removed": 0,
+    "clean_train_rows": 300,
+    "train_pool_rows": 255,
+    "val_rows": 45,
+    "official_test_rows": 120,
+    "dedup_test_rows": 120
+  },
+  "duplicates_and_conflicts": {
+    "train_exact_duplicates": 0,
+    "train_normalized_duplicates": 0,
+    "test_exact_duplicates": 0,
+    "test_normalized_duplicates": 0,
+    "train_conflicting_norm_groups": 0,
+    "test_conflicting_norm_groups": 0,
+    "conflict_rule": "Group by casefolded whitespace-collapsed norm_text; drop any group with >1 distinct category from train pool (0 conflicts observed).",
+    "removed_overlap_examples": [],
+    "test_internal_duplicate_examples": []
+  },
+  "eda": {
+    "train_clean_length": {
+      "char_len": {
+        "min": 18,
+        "mean": 53.35,
+        "median": 44.0,
+        "p95": 103.10000000000002,
+        "max": 334
+      },
+      "word_len": {
+        "min": 4,
+        "mean": 10.91,
+        "median": 9.0,
+        "p95": 21.0,
+        "max": 64
+      }
+    },
+    "test_length": {
+      "char_len": {
+        "min": 14,
+        "mean": 51.87,
+        "median": 45.0,
+        "p95": 115.0,
+        "max": 263
+      },
+      "word_len": {
+        "min": 3,
+        "mean": 10.41,
+        "median": 9.0,
+        "p95": 22.049999999999997,
+        "max": 47
+      }
+    },
+    "train_pool_intent_support": {
+      "min": 21,
+      "max": 22,
+      "mean": 21.25,
+      "median": 21.0
+    },
+    "val_intent_support": {
+      "min": 3,
+      "max": 4,
+      "mean": 3.75
+    },
+    "test_intent_support": {
+      "min": 10,
+      "max": 10
+    },
+    "top_similar_intent_pairs_tfidf": [
+      {
+        "intent_a": "card_arrival",
+        "intent_b": "lost_or_stolen_card",
+        "tfidf_centroid_cosine": 0.508
+      },
+      {
+        "intent_a": "card_not_working",
+        "intent_b": "lost_or_stolen_card",
+        "tfidf_centroid_cosine": 0.495
+      },
+      {
+        "intent_a": "card_arrival",
+        "intent_b": "card_not_working",
+        "tfidf_centroid_cosine": 0.4927
+      },
+      {
+        "intent_a": "card_arrival",
+        "intent_b": "card_delivery_estimate",
+        "tfidf_centroid_cosine": 0.4624
+      },
+      {
+        "intent_a": "card_delivery_estimate",
+        "intent_b": "card_not_working",
+        "tfidf_centroid_cosine": 0.4445
+      },
+      {
+        "intent_a": "card_delivery_estimate",
+        "intent_b": "lost_or_stolen_card",
+        "tfidf_centroid_cosine": 0.4329
+      },
+      {
+        "intent_a": "exchange_rate",
+        "intent_b": "card_payment_wrong_exchange_rate",
+        "tfidf_centroid_cosine": 0.3999
+      },
+      {
+        "intent_a": "card_arrival",
+        "intent_b": "card_linking",
+        "tfidf_centroid_cosine": 0.373
+      },
+      {
+        "intent_a": "card_linking",
+        "intent_b": "lost_or_stolen_card",
+        "tfidf_centroid_cosine": 0.3606
+      },
+      {
+        "intent_a": "card_linking",
+        "intent_b": "card_delivery_estimate",
+        "tfidf_centroid_cosine": 0.3584
+      },
+      {
+        "intent_a": "card_linking",
+        "intent_b": "card_not_working",
+        "tfidf_centroid_cosine": 0.3331
+      },
+      {
+        "intent_a": "card_linking",
+        "intent_b": "exchange_via_app",
+        "tfidf_centroid_cosine": 0.2986
+      },
+      {
+        "intent_a": "exchange_rate",
+        "intent_b": "exchange_via_app",
+        "tfidf_centroid_cosine": 0.2535
+      },
+      {
+        "intent_a": "card_arrival",
+        "intent_b": "pending_cash_withdrawal",
+        "tfidf_centroid_cosine": 0.2489
+      },
+      {
+        "intent_a": "extra_charge_on_statement",
+        "intent_b": "pending_cash_withdrawal",
+        "tfidf_centroid_cosine": 0.2439
+      }
+    ]
+  },
+  "split_protocol": {
+    "val_ratio": 0.15,
+    "val_split_seed": 42,
+    "grouping": "StratifiedShuffleSplit on unique normalized text groups so duplicate phrasings remain in one partition.",
+    "seeds": [
+      42,
+      123
+    ],
+    "budgets_per_intent": [
+      2,
+      4
+    ],
+    "splits": [
+      {
+        "seed": 42,
+        "budget_per_intent": 2,
+        "total_labeled": 24,
+        "total_unlabeled_pool": 231,
+        "total_val": 45
+      },
+      {
+        "seed": 42,
+        "budget_per_intent": 4,
+        "total_labeled": 48,
+        "total_unlabeled_pool": 207,
+        "total_val": 45
+      },
+      {
+        "seed": 123,
+        "budget_per_intent": 2,
+        "total_labeled": 24,
+        "total_unlabeled_pool": 231,
+        "total_val": 45
+      },
+      {
+        "seed": 123,
+        "budget_per_intent": 4,
+        "total_labeled": 48,
+        "total_unlabeled_pool": 207,
+        "total_val": 45
+      }
+    ]
+  },
+  "environment": {
+    "python_version": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_count": 16,
+    "device": "cpu",
+    "cuda_available": false,
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scikit-learn": "1.9.1",
+      "torch": "2.15.0+cpu",
+      "transformers": "5.26.0",
+      "sentence-transformers": "6.3.0",
+      "matplotlib": "3.11.2",
+      "streamlit": "1.68.0"
+    }
+  }
+}

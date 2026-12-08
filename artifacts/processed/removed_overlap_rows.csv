@@ -1,0 +1,13 @@
+text,category,raw_row_id,norm_text,label_id
+"
+How do I unblock my PIN?",pin_blocked,1722,how do i unblock my pin?,13
+What businesses accept this card?,card_acceptance,3103,what businesses accept this card?,24
+"
+Where can I use my card?",card_acceptance,3116,where can i use my card?,24
+"There are a few transaction that I don't recognize, I think someone managed to get my card details and use it.
+",compromised_card,4476,"there are a few transaction that i don't recognize, i think someone managed to get my card details and use it.",35
+"
+At which ATMs can I use this card?",atm_support,4576,at which atms can i use this card?,36
+"
+Which cash machines will allow me to change my PIN?",change_pin,6984,which cash machines will allow me to change my pin?,53
+I don't live in the UK. Can I still get a card?,country_support,9921,i don't live in the uk. can i still get a card?,76

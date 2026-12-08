@@ -1,0 +1,121 @@
+text,category,raw_row_id,norm_text,label_id,row_id
+How do I locate my card?,card_arrival,0,how do i locate my card?,0,0
+"I still have not received my new card, I ordered over a week ago.",card_arrival,1,"i still have not received my new card, i ordered over a week ago.",0,1
+I ordered a card but it has not arrived. Help please!,card_arrival,2,i ordered a card but it has not arrived. help please!,0,2
+Is there a way to know when my card will arrive?,card_arrival,3,is there a way to know when my card will arrive?,0,3
+My card has not arrived yet.,card_arrival,4,my card has not arrived yet.,0,4
+When will I get my card?,card_arrival,5,when will i get my card?,0,5
+Do you know if there is a tracking number for the new card you sent me?,card_arrival,6,do you know if there is a tracking number for the new card you sent me?,0,6
+i have not received my card,card_arrival,7,i have not received my card,0,7
+still waiting on that card,card_arrival,8,still waiting on that card,0,8
+Is it normal to have to wait over a week for my new card?,card_arrival,9,is it normal to have to wait over a week for my new card?,0,9
+Why won't my card show up on the app?,card_linking,10,why won't my card show up on the app?,1,10
+I would like to reactivate my card.,card_linking,11,i would like to reactivate my card.,1,11
+Where do I link the new card?,card_linking,12,where do i link the new card?,1,12
+"I have received my card, can you help me put it in the app?",card_linking,13,"i have received my card, can you help me put it in the app?",1,13
+How do I link a card that I already have?,card_linking,14,how do i link a card that i already have?,1,14
+"I received my new card, but I don't see it in the app anywhere.  What do I do?",card_linking,15,"i received my new card, but i don't see it in the app anywhere. what do i do?",1,15
+How do I re-add a card to the app?,card_linking,16,how do i re-add a card to the app?,1,16
+How do I add the card to my account?,card_linking,17,how do i add the card to my account?,1,17
+Can I put my old card back into the system? I just found it/,card_linking,18,can i put my old card back into the system? i just found it/,1,18
+"I have one of your cards already, how do I link it?",card_linking,19,"i have one of your cards already, how do i link it?",1,19
+I need to know your exchange rates.,exchange_rate,20,i need to know your exchange rates.,2,20
+What exchange rates do you offer?,exchange_rate,21,what exchange rates do you offer?,2,21
+How did you come up with your exchange rates?,exchange_rate,22,how did you come up with your exchange rates?,2,22
+Where do you guys acquire your exchange rate?,exchange_rate,23,where do you guys acquire your exchange rate?,2,23
+How do I find the exchange rate?,exchange_rate,24,how do i find the exchange rate?,2,24
+What are your international exchange rates?,exchange_rate,25,what are your international exchange rates?,2,25
+How often do your exchange rates change,exchange_rate,26,how often do your exchange rates change,2,26
+Please advise what is the exchange rate,exchange_rate,27,please advise what is the exchange rate,2,27
+How are exchange rates calculated?,exchange_rate,28,how are exchange rates calculated?,2,28
+what are exchange rates based on,exchange_rate,29,what are exchange rates based on,2,29
+I purchased something in a foreign currency but the rate applied is wrong,card_payment_wrong_exchange_rate,30,i purchased something in a foreign currency but the rate applied is wrong,3,30
+I made a currency exchange and think I was charged more than I should of been.,card_payment_wrong_exchange_rate,31,i made a currency exchange and think i was charged more than i should of been.,3,31
+the card payment exchange rate is wrong,card_payment_wrong_exchange_rate,32,the card payment exchange rate is wrong,3,32
+The exchange rate was wrong when I bought something outside the country.,card_payment_wrong_exchange_rate,33,the exchange rate was wrong when i bought something outside the country.,3,33
+The exchange rate on my purchase is wrong.,card_payment_wrong_exchange_rate,34,the exchange rate on my purchase is wrong.,3,34
+This rate is too low. Are you sure your using the right exchange rate.,card_payment_wrong_exchange_rate,35,this rate is too low. are you sure your using the right exchange rate.,3,35
+"I bought something, but the exchange rate looks wrong.",card_payment_wrong_exchange_rate,36,"i bought something, but the exchange rate looks wrong.",3,36
+The rate applied to my foreign purchase was incorrect,card_payment_wrong_exchange_rate,37,the rate applied to my foreign purchase was incorrect,3,37
+I bought something in a foreign currency but the rate applied is wrong!,card_payment_wrong_exchange_rate,38,i bought something in a foreign currency but the rate applied is wrong!,3,38
+My exchange went wrong. I swapped Russian Ruble for UK pounds and was charged too much.,card_payment_wrong_exchange_rate,39,my exchange went wrong. i swapped russian ruble for uk pounds and was charged too much.,3,39
+My statement has a dollar I have been charged showing up on it.,extra_charge_on_statement,40,my statement has a dollar i have been charged showing up on it.,4,40
+Why is there a fee for an extra pound in my statement?,extra_charge_on_statement,41,why is there a fee for an extra pound in my statement?,4,41
+I'm not okay with this fee on my statement.,extra_charge_on_statement,42,i'm not okay with this fee on my statement.,4,42
+Why is there an extra dollar charged to my account?,extra_charge_on_statement,43,why is there an extra dollar charged to my account?,4,43
+There is a fee I don't recognize on my statement.,extra_charge_on_statement,44,there is a fee i don't recognize on my statement.,4,44
+I would like a refund on the extra pound I was charged.,extra_charge_on_statement,45,i would like a refund on the extra pound i was charged.,4,45
+Can you explain what this random $1 charge is?,extra_charge_on_statement,46,can you explain what this random $1 charge is?,4,46
+What is this $1 charge on my statement?,extra_charge_on_statement,47,what is this $1 charge on my statement?,4,47
+Why does my statement have these extra charges?,extra_charge_on_statement,48,why does my statement have these extra charges?,4,48
+"I do not remember purchasing anything for 1£, and it is on my statement. Can you please tell me what that is about?",extra_charge_on_statement,49,"i do not remember purchasing anything for 1£, and it is on my statement. can you please tell me what that is about?",4,49
+My withdrawl is still pending.  Why?,pending_cash_withdrawal,50,my withdrawl is still pending. why?,5,50
+My card was denied at an ATM earlier today but the transaction is pending. Please cancel it as I did not receive my money.,pending_cash_withdrawal,51,my card was denied at an atm earlier today but the transaction is pending. please cancel it as i did not receive my money.,5,51
+My transaction is still showing that is pending from my cash withdrawal.,pending_cash_withdrawal,52,my transaction is still showing that is pending from my cash withdrawal.,5,52
+"Hey I tried to get some money out earlier but the machine didn't work. Now just saw the transaction still seems in progress! Can you please check what's going there, seems something is broken, I don't want to be charged for money that I haven't actually received!",pending_cash_withdrawal,53,"hey i tried to get some money out earlier but the machine didn't work. now just saw the transaction still seems in progress! can you please check what's going there, seems something is broken, i don't want to be charged for money that i haven't actually received!",5,53
+How long does the cash withdrawal take to pend?,pending_cash_withdrawal,54,how long does the cash withdrawal take to pend?,5,54
+Why is it taking so long for my cash withdrawal to no longer show as pending?,pending_cash_withdrawal,55,why is it taking so long for my cash withdrawal to no longer show as pending?,5,55
+"I tried taking money from the ATM but no money came out, but the transaction is still pending? How is this possible?",pending_cash_withdrawal,56,"i tried taking money from the atm but no money came out, but the transaction is still pending? how is this possible?",5,56
+"I got some cash of an ATM earlier but this shows up as pending in the app. How can this be still pending, I've got the cash already?",pending_cash_withdrawal,57,"i got some cash of an atm earlier but this shows up as pending in the app. how can this be still pending, i've got the cash already?",5,57
+Why is my withdrawal still pending?,pending_cash_withdrawal,58,why is my withdrawal still pending?,5,58
+Are you sure when the withdrawal will show?,pending_cash_withdrawal,59,are you sure when the withdrawal will show?,5,59
+"If I request that my funds be held, what currencies do you use?",fiat_currency_support,60,"if i request that my funds be held, what currencies do you use?",6,60
+I want to know how many different currencies my money can be in,fiat_currency_support,61,i want to know how many different currencies my money can be in,6,61
+Do you support all fiat currencies?,fiat_currency_support,62,do you support all fiat currencies?,6,62
+Does your system support multiple currency.,fiat_currency_support,63,does your system support multiple currency.,6,63
+What currencies can I hold money in?,fiat_currency_support,64,what currencies can i hold money in?,6,64
+Do you support any currency?,fiat_currency_support,65,do you support any currency?,6,65
+"There is an incoming payment into my account, but it is deactivated. Will they still be processed?",fiat_currency_support,66,"there is an incoming payment into my account, but it is deactivated. will they still be processed?",6,66
+What currencies do you do exchanges for?,fiat_currency_support,67,what currencies do you do exchanges for?,6,67
+"In terms of holding and exchange, what fiat currencies do you use.",fiat_currency_support,68,"in terms of holding and exchange, what fiat currencies do you use.",6,68
+What fiat currencies are used for holding transactions?,fiat_currency_support,69,what fiat currencies are used for holding transactions?,6,69
+I need my card now!,card_delivery_estimate,70,i need my card now!,7,70
+my card was not in the mail again can you advise?,card_delivery_estimate,71,my card was not in the mail again can you advise?,7,71
+i need my card quick,card_delivery_estimate,72,i need my card quick,7,72
+How long will it take to get to me?,card_delivery_estimate,73,how long will it take to get to me?,7,73
+I'm just wondering when my card will get here.,card_delivery_estimate,74,i'm just wondering when my card will get here.,7,74
+Can you get me my card fast?,card_delivery_estimate,75,can you get me my card fast?,7,75
+How long will it take to deliver something to US?,card_delivery_estimate,76,how long will it take to deliver something to us?,7,76
+"I live in the US, how long will it take for delivery?",card_delivery_estimate,77,"i live in the us, how long will it take for delivery?",7,77
+When can I expect my card to be delivered to the US?,card_delivery_estimate,78,when can i expect my card to be delivered to the us?,7,78
+I need my card quickly,card_delivery_estimate,79,i need my card quickly,7,79
+"When traveling, can I auto top-up my card at certain times?",automatic_top_up,80,"when traveling, can i auto top-up my card at certain times?",8,80
+Is there a limit when using auto top-up?,automatic_top_up,81,is there a limit when using auto top-up?,8,81
+Will it automatically top-up or do I need to do that manually if there isn't much cash left?,automatic_top_up,82,will it automatically top-up or do i need to do that manually if there isn't much cash left?,8,82
+"I'm running out of money, can I  auto top up?",automatic_top_up,83,"i'm running out of money, can i auto top up?",8,83
+How do I use auto top up?,automatic_top_up,84,how do i use auto top up?,8,84
+Can it automatically top-up money if there isn't much left?,automatic_top_up,85,can it automatically top-up money if there isn't much left?,8,85
+If there isn't much money left can it automatically top-up?,automatic_top_up,86,if there isn't much money left can it automatically top-up?,8,86
+"I read about the auto-top up function, but can't find it in the app.",automatic_top_up,87,"i read about the auto-top up function, but can't find it in the app.",8,87
+Can I have it add money at certain time intervals when I travel?,automatic_top_up,88,can i have it add money at certain time intervals when i travel?,8,88
+"I'm going to be away for awhile, can I have it add money automatically in certain intervals?",automatic_top_up,89,"i'm going to be away for awhile, can i have it add money automatically in certain intervals?",8,89
+I've tried my card a bunch of times and it never worked.,card_not_working,90,i've tried my card a bunch of times and it never worked.,9,90
+I can't get my card to work.,card_not_working,91,i can't get my card to work.,9,91
+My card appears to be broken how can I fix it?,card_not_working,92,my card appears to be broken how can i fix it?,9,92
+How do I know why my card isn't working?,card_not_working,93,how do i know why my card isn't working?,9,93
+My card broke.,card_not_working,94,my card broke.,9,94
+My card won't work.,card_not_working,95,my card won't work.,9,95
+Why is my card not working?,card_not_working,96,why is my card not working?,9,96
+Can you please identify the problem with my bank card?,card_not_working,97,can you please identify the problem with my bank card?,9,97
+How do I unblock my card using the app?,card_not_working,98,how do i unblock my card using the app?,9,98
+My card does not work,card_not_working,99,my card does not work,9,99
+May I exchange currencies with this?,exchange_via_app,100,may i exchange currencies with this?,10,100
+Tell me how I can exchange between different currency.,exchange_via_app,101,tell me how i can exchange between different currency.,10,101
+Can I change from one currency to another?,exchange_via_app,102,can i change from one currency to another?,10,102
+How do I change GBP to AUD?,exchange_via_app,103,how do i change gbp to aud?,10,103
+Will this app exchange currencies?,exchange_via_app,104,will this app exchange currencies?,10,104
+How do I convert currencies with the app?,exchange_via_app,105,how do i convert currencies with the app?,10,105
+How are currencies exchanged?,exchange_via_app,106,how are currencies exchanged?,10,106
+Can I exchange currencies with this app?,exchange_via_app,107,can i exchange currencies with this app?,10,107
+How do I make an exchange from one currency to another?,exchange_via_app,108,how do i make an exchange from one currency to another?,10,108
+How do I interconvert between AUD and GBP?,exchange_via_app,109,how do i interconvert between aud and gbp?,10,109
+"My entire gym bag, including my wallet, was stolen out of my locker today. Everything in my wallet is gone - how do I block the card to make it can't be used?",lost_or_stolen_card,110,"my entire gym bag, including my wallet, was stolen out of my locker today. everything in my wallet is gone - how do i block the card to make it can't be used?",11,110
+I can't find my card and think it may have been stolen.,lost_or_stolen_card,111,i can't find my card and think it may have been stolen.,11,111
+"Someone stole my card. I need to report it stolen. I made a police report already, but how do I report it with you?",lost_or_stolen_card,112,"someone stole my card. i need to report it stolen. i made a police report already, but how do i report it with you?",11,112
+"I cant find my card, it's gone.",lost_or_stolen_card,113,"i cant find my card, it's gone.",11,113
+My card is lost! What can I do?,lost_or_stolen_card,114,my card is lost! what can i do?,11,114
+I lost my card,lost_or_stolen_card,115,i lost my card,11,115
+Oh no!  I lost my card!  Help!,lost_or_stolen_card,116,oh no! i lost my card! help!,11,116
+"I believe my card has been stolen, what can I do about this situation? It's urgent.",lost_or_stolen_card,117,"i believe my card has been stolen, what can i do about this situation? it's urgent.",11,117
+Help! Someone stole my card!,lost_or_stolen_card,118,help! someone stole my card!,11,118
+Help.  I have a stolen card!,lost_or_stolen_card,119,help. i have a stolen card!,11,119

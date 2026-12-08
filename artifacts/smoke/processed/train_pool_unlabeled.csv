@@ -1,0 +1,256 @@
+row_id,raw_row_id,text,norm_text
+1,1,What can I do if my card still hasn't arrived after 2 weeks?,what can i do if my card still hasn't arrived after 2 weeks?
+2,2,I have been waiting over a week. Is the card still coming?,i have been waiting over a week. is the card still coming?
+3,3,Can I track my card while it is in the process of delivery?,can i track my card while it is in the process of delivery?
+4,4,"How do I know if I will get my card, or if it is lost?","how do i know if i will get my card, or if it is lost?"
+5,5,When did you send me my new card?,when did you send me my new card?
+7,7,What do I do if I still have not received my new card?,what do i do if i still have not received my new card?
+8,8,Does the package with my card have tracking?,does the package with my card have tracking?
+9,9,I ordered my card but it still isn't here,i ordered my card but it still isn't here
+11,11,"I still haven't received my card after two weeks, is it lost?","i still haven't received my card after two weeks, is it lost?"
+12,12,Can you track my card for me?,can you track my card for me?
+13,13,Is there a way to track the delivery of my card?,is there a way to track the delivery of my card?
+14,14,It's been a week since I ordered my card and it's not here. Please help?,it's been a week since i ordered my card and it's not here. please help?
+15,15,Will I be able to track the card that was sent to me?,will i be able to track the card that was sent to me?
+16,16,I don't have my card in 1 week.  Should I be worried?,i don't have my card in 1 week. should i be worried?
+17,17,How do I know when my new card is going to arrive?,how do i know when my new card is going to arrive?
+18,18,My new card has not been delivered to my home yet. What is going on?,my new card has not been delivered to my home yet. what is going on?
+19,19,It's been a week since you issued me a card and I still didn't get it. Should I keep waiting?,it's been a week since you issued me a card and i still didn't get it. should i keep waiting?
+20,20,"On the card that is coming, what's the tracking info?","on the card that is coming, what's the tracking info?"
+21,21,What is the status of my card's delivery?,what is the status of my card's delivery?
+22,22,Have you sent out my card yet?,have you sent out my card yet?
+23,23,My card isn't here yet.,my card isn't here yet.
+24,24,where is my new card?,where is my new card?
+25,25,My card has been found. Is there any way for me to put it back into the app?,my card has been found. is there any way for me to put it back into the app?
+26,26,I was able to find my card. How to I go about putting it into my app?,i was able to find my card. how to i go about putting it into my app?
+27,27,how do I get my card to show in the app?,how do i get my card to show in the app?
+29,29,"lost card found, want to put it back in app","lost card found, want to put it back in app"
+30,30,"I just got a card, how can I add it to the app?","i just got a card, how can i add it to the app?"
+31,31,Is there any way to see my card in the app?,is there any way to see my card in the app?
+33,33,I found my card. How can I put it into my app?,i found my card. how can i put it into my app?
+34,34,How do I make my card show up in the app?,how do i make my card show up in the app?
+35,35,Can you show me where to link the new card?,can you show me where to link the new card?
+37,37,"Show me how to link the new card,","show me how to link the new card,"
+38,38,How do I add an existing card to the app?,how do i add an existing card to the app?
+39,39,I finally got my card.  Now I want to link it.  Is that something you have to do or can I do that?,i finally got my card. now i want to link it. is that something you have to do or can i do that?
+40,40,How do I link one of your card that I already have?,how do i link one of your card that i already have?
+42,42,I found my lost card in my jacket pocket this morning so I'd like to reactivate it please.,i found my lost card in my jacket pocket this morning so i'd like to reactivate it please.
+43,43,Can I add a card that I just found (again) to the app?,can i add a card that i just found (again) to the app?
+44,44,How can I make my card show up in the app?,how can i make my card show up in the app?
+45,45,"I would like to re-activate my card, it was previously reported  lost but I found it this morning.","i would like to re-activate my card, it was previously reported lost but i found it this morning."
+46,46,"Okay, I found my card, can I put it back in the app?","okay, i found my card, can i put it back in the app?"
+47,47,Can I reactivate a card?,can i reactivate a card?
+48,48,I would like to reactivate a card and wondered if that could be done?,i would like to reactivate a card and wondered if that could be done?
+49,49,"I got my card now, how do I make it show up in the app?","i got my card now, how do i make it show up in the app?"
+50,50,What is my money worth in other countries?,what is my money worth in other countries?
+51,51,Will my money be of equal value when I travel abroad?,will my money be of equal value when i travel abroad?
+52,52,Do you know the rate of exchange?,do you know the rate of exchange?
+53,53,What foreign exchange rate will I get on weekdays and on the weekends?,what foreign exchange rate will i get on weekdays and on the weekends?
+54,54,What is the exchange looking like?,what is the exchange looking like?
+55,55,How is the exchange rate doing?,how is the exchange rate doing?
+56,56,I would like to know how exchange rates are calculated when transferring funds.,i would like to know how exchange rates are calculated when transferring funds.
+57,57,I would like to know what exchange rates you use?,i would like to know what exchange rates you use?
+58,58,"If I need to cash foreign transfers, how does that work?","if i need to cash foreign transfers, how does that work?"
+59,59,Do you know what your exchange rates are?,do you know what your exchange rates are?
+60,60,How do I know what exchange rate I will get?,how do i know what exchange rate i will get?
+61,61,What are you exchange rates?,what are you exchange rates?
+62,62,Do you have the best exchange rate?,do you have the best exchange rate?
+63,63,Where can I find your exchange rates?,where can i find your exchange rates?
+64,64,Your exchange rates come from where?,your exchange rates come from where?
+66,66,What's the process for exchanges?,what's the process for exchanges?
+67,67,What do you think of the exchange rate?,what do you think of the exchange rate?
+68,68,How are exchange rates calculated at this bank?,how are exchange rates calculated at this bank?
+70,70,What's the foreign exchange rate I will receive?,what's the foreign exchange rate i will receive?
+73,73,What exchange rate will I receive?,what exchange rate will i receive?
+74,74,What is the basis of your exchange rates?,what is the basis of your exchange rates?
+75,75,"Last Saturday, I was charged extra for the exchange rate on my payment. Is something wrong?","last saturday, i was charged extra for the exchange rate on my payment. is something wrong?"
+77,77,I think the currency exchange that's been applied is wrong.,i think the currency exchange that's been applied is wrong.
+78,78,The exchange rate I was charged for a purchase was not right.,the exchange rate i was charged for a purchase was not right.
+79,79,Can you please explain why the exchange rate for the item I bought is wrong?,can you please explain why the exchange rate for the item i bought is wrong?
+80,80,I think something went wrong with my exchange between Russian Ruble and UK pounds. I was overcharged during the swap.,i think something went wrong with my exchange between russian ruble and uk pounds. i was overcharged during the swap.
+82,82,my exchange rate looks wrong for my last payment,my exchange rate looks wrong for my last payment
+83,83,The exchange rate you are using is bad.This can't be the official interbank exchange rate.,the exchange rate you are using is bad.this can't be the official interbank exchange rate.
+84,84,I was charged the wing amount for an item.,i was charged the wing amount for an item.
+85,85,the exchange rate on my payment was wrong,the exchange rate on my payment was wrong
+86,86,Why is the exchange rate terrible?  That can't be close to the actual interbank rate.,why is the exchange rate terrible? that can't be close to the actual interbank rate.
+87,87,An incorrect exchange rate was applied to an item I bought.,an incorrect exchange rate was applied to an item i bought.
+88,88,The exchange rate was incorrect for an item I bought.,the exchange rate was incorrect for an item i bought.
+89,89,The exchange rate on my payment doesn't look right,the exchange rate on my payment doesn't look right
+90,90,"I just saw the exchange rate you use, but it's so bad that I can't believe that it's the official interbank exchange rate! Is this truly the official interbank exchange rate?","i just saw the exchange rate you use, but it's so bad that i can't believe that it's the official interbank exchange rate! is this truly the official interbank exchange rate?"
+91,91,This exchange rate you use is awful! Please tell me this is a mistake and not the official interbank exchange rate!,this exchange rate you use is awful! please tell me this is a mistake and not the official interbank exchange rate!
+92,92,After purchasing an item I noticed the exchange rate was incorrect.,after purchasing an item i noticed the exchange rate was incorrect.
+95,95,My exchange rate isn't correct.,my exchange rate isn't correct.
+96,96,Why was the exchange rate so wrong when I bought something!,why was the exchange rate so wrong when i bought something!
+97,97,My exchange rate was wrong for an Item I bought!,my exchange rate was wrong for an item i bought!
+98,98,I was using a foreign currecy to make a payment and the applied the wrong rate.,i was using a foreign currecy to make a payment and the applied the wrong rate.
+99,99,The exchange rate was incorrect for this item I bought.,the exchange rate was incorrect for this item i bought.
+100,100,Why is there an extra fee on my statement?,why is there an extra fee on my statement?
+101,101,Why did they charge me an extra $1?,why did they charge me an extra $1?
+102,102,Why is there a 1 euro fee on my statement?,why is there a 1 euro fee on my statement?
+104,104,I am inquiring about a $1 charge on my statement.,i am inquiring about a $1 charge on my statement.
+105,105,What is the $1 transaction on my account?,what is the $1 transaction on my account?
+106,106,What is this extra pound charge for?,what is this extra pound charge for?
+107,107,I was charged $1 in a transaction.,i was charged $1 in a transaction.
+108,108,What is the reason for the extra fee on my statement?,what is the reason for the extra fee on my statement?
+109,109,There is a pending 1£ charge on my statement.  I haven't purchased anything for 1£.  Why is it on my statement?,there is a pending 1£ charge on my statement. i haven't purchased anything for 1£. why is it on my statement?
+110,110,Have have a small charge on my account from someone I purchased with but I'm not sure what it relates to.,have have a small charge on my account from someone i purchased with but i'm not sure what it relates to.
+111,111,"I have a strange transaction for £1 on my statement, what is that?","i have a strange transaction for £1 on my statement, what is that?"
+113,113,I have been charged a pound for something that appears on my statement,i have been charged a pound for something that appears on my statement
+114,114,Why is there a $1 charge on my statement?,why is there a $1 charge on my statement?
+116,116,Is there a reason why there is an extra £1 charge on my account?,is there a reason why there is an extra £1 charge on my account?
+117,117,Can you tell me what this fee is on my statement?,can you tell me what this fee is on my statement?
+118,118,Why has another fee been placed on my statement?,why has another fee been placed on my statement?
+119,119,There has been a charge pending on my account statement that I can't figue out it's for a dollar.,there has been a charge pending on my account statement that i can't figue out it's for a dollar.
+120,120,€1 was in my statement as an extra fee.,€1 was in my statement as an extra fee.
+121,121,Why is there an extra charge on my statement.,why is there an extra charge on my statement.
+123,123,I see a $1 charge in a transaction.,i see a $1 charge in a transaction.
+124,124,I had to pay a pound more than I anticipated!,i had to pay a pound more than i anticipated!
+125,125,I would like to know why a withdraw I made for some cash shows up as pending.,i would like to know why a withdraw i made for some cash shows up as pending.
+126,126,Why is my cash withdrawal still showing as pending?,why is my cash withdrawal still showing as pending?
+127,127,"I have the cash already, my account still shows up as pending.  How can my account be still pending?","i have the cash already, my account still shows up as pending. how can my account be still pending?"
+128,128,I tried to get cash out of the ATM but it is taking too long,i tried to get cash out of the atm but it is taking too long
+130,130,What does it mean if my cash withdrawal does not show up properly?,what does it mean if my cash withdrawal does not show up properly?
+131,131,"Hello, I have a pending transaction in my account due to an ATM machine that wasn't working. In any case if the transaction goes through, after how long can I get my money back?","hello, i have a pending transaction in my account due to an atm machine that wasn't working. in any case if the transaction goes through, after how long can i get my money back?"
+132,132,Why is my ATM withdrawal still pending?,why is my atm withdrawal still pending?
+133,133,Is the cash withdrawal going to show?,is the cash withdrawal going to show?
+135,135,My account shows up as pending after I received cash from the ATM earlier.  How can this be still pending? I've got the cash already.,my account shows up as pending after i received cash from the atm earlier. how can this be still pending? i've got the cash already.
+137,137,"The transaction for the cash I pulled out of the ATM earlier is pending in the app, but how if I already have the cash?","the transaction for the cash i pulled out of the atm earlier is pending in the app, but how if i already have the cash?"
+138,138,Why has my withdrawal not posted?,why has my withdrawal not posted?
+139,139,"When I used one of the ATMs in the city centre today, I tried to take out some money, but for whatever reason, the machine declined my card. Just checked it out in my account and that amount is still showing as pending! Is there any way that you can cancel this transaction, because I did not receive any money whatsoever from the ATM","when i used one of the atms in the city centre today, i tried to take out some money, but for whatever reason, the machine declined my card. just checked it out in my account and that amount is still showing as pending! is there any way that you can cancel this transaction, because i did not receive any money whatsoever from the atm"
+140,140,Why is the cash withdraw I made shown as pending?,why is the cash withdraw i made shown as pending?
+142,142,Should my cash withdrawal still be pending?,should my cash withdrawal still be pending?
+143,143,"Hey, I tried to withdraw some cash earlier and it's saying it's pending? Will I be charged for this?","hey, i tried to withdraw some cash earlier and it's saying it's pending? will i be charged for this?"
+144,144,There should be a cash withdrawal that I haven't seen yet.,there should be a cash withdrawal that i haven't seen yet.
+145,145,Why is the app showing a still pending message on a withdraw that has already been done?,why is the app showing a still pending message on a withdraw that has already been done?
+146,146,Why is my cash withdrawal still pending?,why is my cash withdrawal still pending?
+147,147,"If my cash withdrawal is still not showing, is something wrong?","if my cash withdrawal is still not showing, is something wrong?"
+148,148,I noticed on my online statement that an ATM withdrawal I made early is still pending.  Is this accurate?,i noticed on my online statement that an atm withdrawal i made early is still pending. is this accurate?
+149,149,I made a cash withdrawal at an ATM but it still says pending in my account.,i made a cash withdrawal at an atm but it still says pending in my account.
+152,152,How many currencies can I have money in in my account?,how many currencies can i have money in in my account?
+153,153,Is the EUR accepted for exchanges?,is the eur accepted for exchanges?
+154,154,Is it okay to hold money in multiple currencies?,is it okay to hold money in multiple currencies?
+155,155,Can I have money in more than one currency in my account?,can i have money in more than one currency in my account?
+156,156,What currencies can I have?,what currencies can i have?
+157,157,What currencies can my account be in?,what currencies can my account be in?
+158,158,How many currencies can I have?,how many currencies can i have?
+159,159,Are EUR exchanges allowed?,are eur exchanges allowed?
+161,161,Do you convert to Euro?,do you convert to euro?
+162,162,What fiat currencies can I use for holding and exchanging?,what fiat currencies can i use for holding and exchanging?
+163,163,Can exchanged be made to EUR?,can exchanged be made to eur?
+164,164,I need to know what flat currencies you support for holding and exchange.,i need to know what flat currencies you support for holding and exchange.
+165,165,Do you support other currencies?,do you support other currencies?
+166,166,Can you convert to EUR?,can you convert to eur?
+167,167,What are the fiat currencies used?,what are the fiat currencies used?
+168,168,"What currencies can I not hold many in, if so what are they?","what currencies can i not hold many in, if so what are they?"
+169,169,How many different currencies can I have my money in?,how many different currencies can i have my money in?
+170,170,Which fiat currencies are supported by you?,which fiat currencies are supported by you?
+172,172,Are there any fiat currencies that you will not work with?,are there any fiat currencies that you will not work with?
+173,173,I wondered if multiple currencies is okay?,i wondered if multiple currencies is okay?
+174,174,Are all fiat currencies supported?,are all fiat currencies supported?
+175,175,Can it specifically be delivered on a certain date?,can it specifically be delivered on a certain date?
+176,176,I need to get my card quickly,i need to get my card quickly
+177,177,When can I expect my card? I live in the US.,when can i expect my card? i live in the us.
+178,178,Help! When will the card arrive at my home?,help! when will the card arrive at my home?
+179,179,Can I get my card fast tracked?,can i get my card fast tracked?
+180,180,How long is the wait for my card?,how long is the wait for my card?
+181,181,i need to expedite my card,i need to expedite my card
+182,182,When should I expect to receive my card?,when should i expect to receive my card?
+183,183,How long until my card will get here?,how long until my card will get here?
+184,184,How long is the delivery time to the US?,how long is the delivery time to the us?
+185,185,Can I have it delivered on a specific date?,can i have it delivered on a specific date?
+186,186,"i am express delivering my card to the us, how long will that take","i am express delivering my card to the us, how long will that take"
+187,187,I need my card soon.,i need my card soon.
+188,188,Can I choose when my card is delivered?,can i choose when my card is delivered?
+191,191,When can I expect delivery?,when can i expect delivery?
+192,192,Can I specify a day for my card to be delivered?,can i specify a day for my card to be delivered?
+193,193,I'm worried my card might be lost in the mail? How long does it usually take to arrive?,i'm worried my card might be lost in the mail? how long does it usually take to arrive?
+194,194,When will my card be delivered?,when will my card be delivered?
+195,195,can the delivery be specific to my needs?,can the delivery be specific to my needs?
+198,198,How quickly can you get me my card?,how quickly can you get me my card?
+199,199,can I choose delivery times to suite me?,can i choose delivery times to suite me?
+200,200,Can I add money automatically to my account while traveling?,can i add money automatically to my account while traveling?
+201,201,i need help finding the auto top up option.,i need help finding the auto top up option.
+202,202,What are the maximum amount you can do for auto top-up?,what are the maximum amount you can do for auto top-up?
+203,203,I can't find the auto-top up option.,i can't find the auto-top up option.
+204,204,Does the auto top-up have any limits?,does the auto top-up have any limits?
+205,205,When do i activate auto top-up?,when do i activate auto top-up?
+206,206,Can I have money transferred into my account at different intervals along my trip?,can i have money transferred into my account at different intervals along my trip?
+207,207,"I going to be traveling, can I set up auto top-up if I run low on money?","i going to be traveling, can i set up auto top-up if i run low on money?"
+208,208,Is there an automatic top up feature?,is there an automatic top up feature?
+210,210,Is there a daily auto top-up limit?,is there a daily auto top-up limit?
+211,211,How do I access the option to top up?,how do i access the option to top up?
+213,213,How low does the balance have to be before the system updates?,how low does the balance have to be before the system updates?
+214,214,Is there a auto top-up option?,is there a auto top-up option?
+215,215,How do i set up auto top-up?,how do i set up auto top-up?
+216,216,"If there isn't much money left over, will it top-up automatically?","if there isn't much money left over, will it top-up automatically?"
+217,217,Do I need to set a limit on auto top-up?,do i need to set a limit on auto top-up?
+218,218,can you top up your account automatically,can you top up your account automatically
+220,220,Is an auto top-up option available?,is an auto top-up option available?
+222,222,Tell me where I can find the auto top up feature and a little bit about it please.,tell me where i can find the auto top up feature and a little bit about it please.
+223,223,How do I start auto top up?,how do i start auto top up?
+224,224,I am inquiring about your auto top up feature.,i am inquiring about your auto top up feature.
+225,225,I can't use my card because it is not working.,i can't use my card because it is not working.
+226,226,I can't seem to be able to use my card,i can't seem to be able to use my card
+228,228,Can you tell me what the problem with my card is? It was declined at a restaurant today.,can you tell me what the problem with my card is? it was declined at a restaurant today.
+229,229,How do I fix a broken card?,how do i fix a broken card?
+230,230,My card was working but now it doesn't.,my card was working but now it doesn't.
+231,231,I cannot seem to use my card.,i cannot seem to use my card.
+232,232,I think my card is broke it's not working anymore,i think my card is broke it's not working anymore
+233,233,I have not been able to use this card.,i have not been able to use this card.
+234,234,What do I do if i accidentally broke my card?,what do i do if i accidentally broke my card?
+235,235,How come my card doesn't work anymore?,how come my card doesn't work anymore?
+236,236,"For a week now, I have tried to use my card and it is still not working.","for a week now, i have tried to use my card and it is still not working."
+237,237,My actual card isn't functioning.,my actual card isn't functioning.
+238,238,I can't get the card itself to work.,i can't get the card itself to work.
+239,239,What should I do if my card doesn't work?,what should i do if my card doesn't work?
+240,240,Why won't my card work.,why won't my card work.
+241,241,My card will not work,my card will not work
+242,242,My card is not working.,my card is not working.
+244,244,My card seems to not be working at all.,my card seems to not be working at all.
+245,245,My card gets rejected when I try to use it,my card gets rejected when i try to use it
+247,247,Why can't I use my card?,why can't i use my card?
+248,248,I think my card is broke?,i think my card is broke?
+249,249,What do I do?  My card is broken.,what do i do? my card is broken.
+250,250,Can I change from AUD to GBP?,can i change from aud to gbp?
+251,251,"I need to exchange between different currencies, like GBP and USD. Can I do that with your app?","i need to exchange between different currencies, like gbp and usd. can i do that with your app?"
+253,253,Does the app allowing exchanges between USD and GBP,does the app allowing exchanges between usd and gbp
+254,254,What if I need to use GBP instead of USD?,what if i need to use gbp instead of usd?
+255,255,I am from X but am traveling to Y - how do I get currency for Y?,i am from x but am traveling to y - how do i get currency for y?
+256,256,Is it possible to change from AUD to GBP?,is it possible to change from aud to gbp?
+257,257,Can money be exchanged from one currency to another?,can money be exchanged from one currency to another?
+258,258,How can I change USD to GBP?,how can i change usd to gbp?
+259,259,What currencies can be exchanged in the app?,what currencies can be exchanged in the app?
+261,261,How can I exchange AUD for GBP?,how can i exchange aud for gbp?
+262,262,Can I possibly change my currency to another?,can i possibly change my currency to another?
+263,263,I would like to exchange currencies on the app. How do I do this?,i would like to exchange currencies on the app. how do i do this?
+264,264,What do I do to exchange currency?,what do i do to exchange currency?
+265,265,Is it possible to exchange currencies?,is it possible to exchange currencies?
+266,266,Can turn my money into another currency?,can turn my money into another currency?
+267,267,I would like to change to a different currency.,i would like to change to a different currency.
+269,269,"I do not need GBP, I need AUD, how do I convert it?","i do not need gbp, i need aud, how do i convert it?"
+270,270,"Instead of GBP, how do I exchange for AUD?","instead of gbp, how do i exchange for aud?"
+271,271,Is currency exchange possible?,is currency exchange possible?
+272,272,"Using your app, would I be able to exchange between USD and GBP?","using your app, would i be able to exchange between usd and gbp?"
+273,273,Can I use this app for both USD and GBP?,can i use this app for both usd and gbp?
+274,274,I am trying to find out how to exchange currency X with currency Y.,i am trying to find out how to exchange currency x with currency y.
+275,275,Has there been any activity on my card today?,has there been any activity on my card today?
+276,276,I lost my wallet and all my cards were in it.,i lost my wallet and all my cards were in it.
+277,277,I'm panicking!  I lost my card!  Help!,i'm panicking! i lost my card! help!
+278,278,I need to report a stolen card,i need to report a stolen card
+279,279,How do I replace a stolen card?,how do i replace a stolen card?
+280,280,Can you provide information for freezing my card immediately?,can you provide information for freezing my card immediately?
+282,282,I can't find my card! Can you help?,i can't find my card! can you help?
+283,283,"Hi, I am on vacation in Spain and someone stole my bag with my phone and wallet with cards and everything. Can you block it ASAP and then I want to order a new one also ASAP.","hi, i am on vacation in spain and someone stole my bag with my phone and wallet with cards and everything. can you block it asap and then i want to order a new one also asap."
+284,284,Help! I lost my card!,help! i lost my card!
+285,285,My card is missing.  Please help.,my card is missing. please help.
+286,286,I think that my card has been stolen!,i think that my card has been stolen!
+287,287,My card was stolen,my card was stolen
+288,288,A fee shouldn't apply to me if my card was stolen.,a fee shouldn't apply to me if my card was stolen.
+289,289,"My card has been stolen. I reported it with the police, but I need to report it with you as well.","my card has been stolen. i reported it with the police, but i need to report it with you as well."
+290,290,Can you tell me the status of my new card?,can you tell me the status of my new card?
+292,292,"I can't find my card, it is lost.","i can't find my card, it is lost."
+293,293,My card is lost!  Please help me!,my card is lost! please help me!
+295,295,What should I do if I think my card was stolen?,what should i do if i think my card was stolen?
+297,297,"I thought I left my card at a restaurant, but they claim not to have it and now I don't have any idea where it is. I'm so worried that someone might be using it fraudulently. Is there any way to look into this?","i thought i left my card at a restaurant, but they claim not to have it and now i don't have any idea where it is. i'm so worried that someone might be using it fraudulently. is there any way to look into this?"
+298,298,My bag got stolen with all my cards. Can you please cancel my card and send a new one?,my bag got stolen with all my cards. can you please cancel my card and send a new one?
+299,299,I think my card is stolen!,i think my card is stolen!

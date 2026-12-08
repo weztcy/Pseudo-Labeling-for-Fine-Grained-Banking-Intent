@@ -1,0 +1,10 @@
+budget,seed,last_executed_round,selected_best_round,missing_intent
+10,42,1,0,card_arrival
+10,42,1,0,transfer_not_received_by_recipient
+10,42,1,0,card_payment_not_recognised
+10,42,1,0,topping_up_by_card
+10,42,1,0,top_up_failed
+10,42,1,0,cash_withdrawal_not_recognised
+10,123,2,0,supported_cards_and_currencies
+10,123,2,0,topping_up_by_card
+10,2026,3,3,topping_up_by_card

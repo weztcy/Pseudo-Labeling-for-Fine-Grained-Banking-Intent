@@ -1,0 +1,284 @@
+{
+  "smoke_mode": false,
+  "unit_of_observation": "Single customer banking query utterance (column 'text') mapped to 1 of 77 fine-grained banking intents (column 'category').",
+  "dataset_hashes_sha256": {
+    "categories.json": "53261da888122daf2d120d925458631d9619e15d82e56052e7a42e535ce32b63",
+    "LICENSE.txt": "7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661",
+    "test.csv": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+    "train.csv": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b"
+  },
+  "counts": {
+    "raw_train_rows": 10003,
+    "raw_test_rows": 3080,
+    "num_categories": 77,
+    "train_empty_dropped": 0,
+    "test_empty_count": 0,
+    "train_conflict_rows_dropped": 0,
+    "cross_split_overlap_unique_norms": 7,
+    "cross_split_overlap_train_rows_removed": 7,
+    "clean_train_rows": 9996,
+    "train_pool_rows": 8496,
+    "val_rows": 1500,
+    "official_test_rows": 3080,
+    "dedup_test_rows": 3079
+  },
+  "duplicates_and_conflicts": {
+    "train_exact_duplicates": 0,
+    "train_normalized_duplicates": 4,
+    "test_exact_duplicates": 0,
+    "test_normalized_duplicates": 1,
+    "train_conflicting_norm_groups": 0,
+    "test_conflicting_norm_groups": 0,
+    "conflict_rule": "Group by casefolded whitespace-collapsed norm_text; drop any group with >1 distinct category from train pool (0 conflicts observed).",
+    "removed_overlap_examples": [
+      {
+        "raw_row_id": 1722,
+        "category": "pin_blocked",
+        "text": "\nHow do I unblock my PIN?"
+      },
+      {
+        "raw_row_id": 3103,
+        "category": "card_acceptance",
+        "text": "What businesses accept this card?"
+      },
+      {
+        "raw_row_id": 3116,
+        "category": "card_acceptance",
+        "text": "\nWhere can I use my card?"
+      },
+      {
+        "raw_row_id": 4476,
+        "category": "compromised_card",
+        "text": "There are a few transaction that I don't recognize, I think someone managed to get my card details and use it.\n"
+      },
+      {
+        "raw_row_id": 4576,
+        "category": "atm_support",
+        "text": "\nAt which ATMs can I use this card?"
+      },
+      {
+        "raw_row_id": 6984,
+        "category": "change_pin",
+        "text": "\nWhich cash machines will allow me to change my PIN?"
+      },
+      {
+        "raw_row_id": 9921,
+        "category": "country_support",
+        "text": "I don't live in the UK. Can I still get a card?"
+      }
+    ],
+    "test_internal_duplicate_examples": [
+      {
+        "row_id": 1441,
+        "category": "atm_support",
+        "text": "Which ATMs accept this card?"
+      },
+      {
+        "row_id": 1461,
+        "category": "atm_support",
+        "text": "\nWhich ATMs accept this card?"
+      }
+    ]
+  },
+  "eda": {
+    "train_clean_length": {
+      "char_len": {
+        "min": 13,
+        "mean": 59.48,
+        "median": 47.0,
+        "p95": 152.0,
+        "max": 433
+      },
+      "word_len": {
+        "min": 2,
+        "mean": 11.95,
+        "median": 10.0,
+        "p95": 29.25,
+        "max": 79
+      }
+    },
+    "test_length": {
+      "char_len": {
+        "min": 13,
+        "mean": 54.23,
+        "median": 45.0,
+        "p95": 124.0,
+        "max": 368
+      },
+      "word_len": {
+        "min": 2,
+        "mean": 10.95,
+        "median": 9.0,
+        "p95": 24.0,
+        "max": 69
+      }
+    },
+    "train_pool_intent_support": {
+      "min": 30,
+      "max": 159,
+      "mean": 110.34,
+      "median": 108.0
+    },
+    "val_intent_support": {
+      "min": 5,
+      "max": 28,
+      "mean": 19.48
+    },
+    "test_intent_support": {
+      "min": 40,
+      "max": 40
+    },
+    "top_similar_intent_pairs_tfidf": [
+      {
+        "intent_a": "card_payment_wrong_exchange_rate",
+        "intent_b": "wrong_exchange_rate_for_cash_withdrawal",
+        "tfidf_centroid_cosine": 0.806
+      },
+      {
+        "intent_a": "top_up_reverted",
+        "intent_b": "top_up_failed",
+        "tfidf_centroid_cosine": 0.7633
+      },
+      {
+        "intent_a": "pending_top_up",
+        "intent_b": "top_up_failed",
+        "tfidf_centroid_cosine": 0.7468
+      },
+      {
+        "intent_a": "why_verify_identity",
+        "intent_b": "verify_my_identity",
+        "tfidf_centroid_cosine": 0.7458
+      },
+      {
+        "intent_a": "pending_top_up",
+        "intent_b": "top_up_reverted",
+        "tfidf_centroid_cosine": 0.7189
+      },
+      {
+        "intent_a": "getting_virtual_card",
+        "intent_b": "virtual_card_not_working",
+        "tfidf_centroid_cosine": 0.7152
+      },
+      {
+        "intent_a": "card_payment_fee_charged",
+        "intent_b": "cash_withdrawal_charge",
+        "tfidf_centroid_cosine": 0.6722
+      },
+      {
+        "intent_a": "transfer_fee_charged",
+        "intent_b": "cash_withdrawal_charge",
+        "tfidf_centroid_cosine": 0.6705
+      },
+      {
+        "intent_a": "declined_card_payment",
+        "intent_b": "reverted_card_payment?",
+        "tfidf_centroid_cosine": 0.6638
+      },
+      {
+        "intent_a": "card_payment_fee_charged",
+        "intent_b": "transfer_fee_charged",
+        "tfidf_centroid_cosine": 0.6623
+      },
+      {
+        "intent_a": "topping_up_by_card",
+        "intent_b": "top_up_failed",
+        "tfidf_centroid_cosine": 0.6508
+      },
+      {
+        "intent_a": "why_verify_identity",
+        "intent_b": "unable_to_verify_identity",
+        "tfidf_centroid_cosine": 0.6476
+      },
+      {
+        "intent_a": "disposable_card_limits",
+        "intent_b": "get_disposable_virtual_card",
+        "tfidf_centroid_cosine": 0.6381
+      },
+      {
+        "intent_a": "unable_to_verify_identity",
+        "intent_b": "verify_my_identity",
+        "tfidf_centroid_cosine": 0.6086
+      },
+      {
+        "intent_a": "pin_blocked",
+        "intent_b": "get_physical_card",
+        "tfidf_centroid_cosine": 0.608
+      }
+    ]
+  },
+  "split_protocol": {
+    "val_ratio": 0.15,
+    "val_split_seed": 42,
+    "grouping": "StratifiedShuffleSplit on unique normalized text groups so duplicate phrasings remain in one partition.",
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "budgets_per_intent": [
+      5,
+      10
+    ],
+    "splits": [
+      {
+        "seed": 42,
+        "budget_per_intent": 5,
+        "total_labeled": 385,
+        "total_unlabeled_pool": 8111,
+        "total_val": 1500
+      },
+      {
+        "seed": 42,
+        "budget_per_intent": 10,
+        "total_labeled": 770,
+        "total_unlabeled_pool": 7725,
+        "total_val": 1500
+      },
+      {
+        "seed": 123,
+        "budget_per_intent": 5,
+        "total_labeled": 385,
+        "total_unlabeled_pool": 8111,
+        "total_val": 1500
+      },
+      {
+        "seed": 123,
+        "budget_per_intent": 10,
+        "total_labeled": 770,
+        "total_unlabeled_pool": 7725,
+        "total_val": 1500
+      },
+      {
+        "seed": 2026,
+        "budget_per_intent": 5,
+        "total_labeled": 385,
+        "total_unlabeled_pool": 8111,
+        "total_val": 1500
+      },
+      {
+        "seed": 2026,
+        "budget_per_intent": 10,
+        "total_labeled": 770,
+        "total_unlabeled_pool": 7724,
+        "total_val": 1500
+      }
+    ]
+  },
+  "environment": {
+    "python_version": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_count": 16,
+    "device": "cpu",
+    "cuda_available": false,
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scikit-learn": "1.9.1",
+      "torch": "2.15.0+cpu",
+      "transformers": "5.26.0",
+      "sentence-transformers": "6.3.0",
+      "matplotlib": "3.11.2",
+      "streamlit": "1.68.0"
+    }
+  }
+}

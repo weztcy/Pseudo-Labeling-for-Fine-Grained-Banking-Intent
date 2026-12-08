@@ -1,0 +1,45 @@
+{
+  "num_classes": 12,
+  "categories": [
+    "card_arrival",
+    "card_linking",
+    "exchange_rate",
+    "card_payment_wrong_exchange_rate",
+    "extra_charge_on_statement",
+    "pending_cash_withdrawal",
+    "fiat_currency_support",
+    "card_delivery_estimate",
+    "automatic_top_up",
+    "card_not_working",
+    "exchange_via_app",
+    "lost_or_stolen_card"
+  ],
+  "label2id": {
+    "card_arrival": 0,
+    "card_linking": 1,
+    "exchange_rate": 2,
+    "card_payment_wrong_exchange_rate": 3,
+    "extra_charge_on_statement": 4,
+    "pending_cash_withdrawal": 5,
+    "fiat_currency_support": 6,
+    "card_delivery_estimate": 7,
+    "automatic_top_up": 8,
+    "card_not_working": 9,
+    "exchange_via_app": 10,
+    "lost_or_stolen_card": 11
+  },
+  "id2label": {
+    "0": "card_arrival",
+    "1": "card_linking",
+    "2": "exchange_rate",
+    "3": "card_payment_wrong_exchange_rate",
+    "4": "extra_charge_on_statement",
+    "5": "pending_cash_withdrawal",
+    "6": "fiat_currency_support",
+    "7": "card_delivery_estimate",
+    "8": "automatic_top_up",
+    "9": "card_not_working",
+    "10": "exchange_via_app",
+    "11": "lost_or_stolen_card"
+  }
+}

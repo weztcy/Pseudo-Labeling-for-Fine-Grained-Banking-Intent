@@ -1,0 +1,13 @@
+label_id,category,raw_train_count,clean_train_count,train_pool_count,val_count,test_count,mean_word_len
+0,card_arrival,25,25,22,3,10,10.68
+1,card_linking,25,25,21,4,10,13.36
+2,exchange_rate,25,25,21,4,10,8.4
+3,card_payment_wrong_exchange_rate,25,25,21,4,10,13.28
+4,extra_charge_on_statement,25,25,21,4,10,12.0
+5,pending_cash_withdrawal,25,25,21,4,10,17.48
+6,fiat_currency_support,25,25,21,4,10,7.72
+7,card_delivery_estimate,25,25,21,4,10,8.44
+8,automatic_top_up,25,25,21,4,10,9.48
+9,card_not_working,25,25,22,3,10,8.64
+10,exchange_via_app,25,25,22,3,10,9.48
+11,lost_or_stolen_card,25,25,21,4,10,12.0
